@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    name: Verify (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+          cache: true
+
+      - name: Go vet
+        run: go vet ./...
+
+      - name: Go test (Windows full suite)
+        if: runner.os == 'Windows'
+        run: go test ./...
+
+      - name: Go test (Linux short suite)
+        if: runner.os != 'Windows'
+        run: go test -short ./...
+
+      - name: Build binary
+        run: go build -buildvcs=false ./cmd/gasperai

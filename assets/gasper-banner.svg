@@ -1,0 +1,237 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="GasperAI — Lightweight Go AI Coding Harness and Verification Orchestrator">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0b1324"/>
+    </linearGradient>
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="50%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="furCream" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f7dfb9"/>
+      <stop offset="100%" stop-color="#e8be86"/>
+    </linearGradient>
+    <linearGradient id="furWhite" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1ece4"/>
+    </linearGradient>
+    <linearGradient id="earPink" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f5c2c7"/>
+      <stop offset="100%" stop-color="#e39ba6"/>
+    </linearGradient>
+    <linearGradient id="sweaterGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="laptopGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="screenGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.2"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rightAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .float-ghost {
+        animation: floatGhost 3.6s ease-in-out infinite;
+        transform-origin: 175px 130px;
+      }
+      .pulse-aura {
+        animation: pulseAura 3.6s ease-in-out infinite;
+        transform-origin: 175px 140px;
+      }
+      .cursor-blink {
+        animation: blink 1.05s step-end infinite;
+      }
+      .spark-1 {
+        animation: twinkle 2.8s ease-in-out infinite;
+      }
+      .spark-2 {
+        animation: twinkle 3.4s ease-in-out 0.9s infinite;
+      }
+      .spark-3 {
+        animation: twinkle 2.4s ease-in-out 1.6s infinite;
+      }
+      .code-line-1 {
+        animation: codePulse 2.6s ease-in-out infinite;
+      }
+      .code-line-2 {
+        animation: codePulse 2.6s ease-in-out 0.5s infinite;
+      }
+      .code-line-3 {
+        animation: codePulse 2.6s ease-in-out 1.0s infinite;
+      }
+      @keyframes floatGhost {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-7px); }
+      }
+      @keyframes pulseAura {
+        0%, 100% { opacity: 0.75; transform: scale(1); }
+        50% { opacity: 1; transform: scale(1.06); }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.25; transform: scale(0.85); }
+        50% { opacity: 1; transform: scale(1.15); }
+      }
+      @keyframes codePulse {
+        0%, 100% { opacity: 0.55; }
+        50% { opacity: 1; }
+      }
+      .title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-weight: 800;
+        letter-spacing: -1.2px;
+      }
+      .subtitle {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-weight: 500;
+      }
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="2" y="2" width="956" height="276" rx="18" fill="url(#bgGrad)" stroke="#26324d" stroke-width="2"/>
+
+  <!-- Subtle Grid Accent -->
+  <g opacity="0.08" stroke="#94a3b8" stroke-width="1">
+    <line x1="0" y1="70" x2="960" y2="70"/>
+    <line x1="0" y1="140" x2="960" y2="140"/>
+    <line x1="0" y1="210" x2="960" y2="210"/>
+    <line x1="330" y1="0" x2="330" y2="280"/>
+    <line x1="640" y1="0" x2="640" y2="280"/>
+  </g>
+
+  <!-- Ambient Glows -->
+  <ellipse class="pulse-aura" cx="175" cy="145" rx="118" ry="96" fill="url(#aura)"/>
+  <ellipse cx="770" cy="110" rx="180" ry="120" fill="url(#rightAura)"/>
+
+  <!-- Floating Sparks around Mascot -->
+  <g filter="url(#softGlow)">
+    <circle class="spark-1" cx="76" cy="76" r="3.5" fill="#a78bfa"/>
+    <circle class="spark-2" cx="272" cy="64" r="3" fill="#38bdf8"/>
+    <path class="spark-3" d="M286 122 l3 7 l7 3 l-7 3 l-3 7 l-3-7 l-7-3 l7-3 z" fill="#c4b5fd"/>
+    <path class="spark-1" d="M68 158 l2.2 5 l5 2.2 l-5 2.2 l-2.2 5 l-2.2-5 l-5-2.2 l5-2.2 z" fill="#38bdf8"/>
+  </g>
+
+  <!-- Animated Gasper Puppy Mascot Coding on Laptop -->
+  <g class="float-ghost">
+    <!-- Cozy Dark Beanbag Cushion -->
+    <ellipse cx="175" cy="184" rx="76" ry="44" fill="#171e2e" stroke="#2d3b59" stroke-width="1.5"/>
+
+    <!-- Cozy Slate Sweater & Shoulders -->
+    <path d="M134 156 C134 134, 152 128, 175 128 C198 128, 216 134, 216 156 L214 176 L136 176 Z" fill="url(#sweaterGrad)" stroke="#64748b" stroke-opacity="0.35" stroke-width="1.2"/>
+
+    <!-- Big Pointed Cream Ears -->
+    <path d="M138 92 C122 72, 114 48, 124 38 C134 30, 152 46, 160 66 Z" fill="url(#furCream)" stroke="#d9aa73" stroke-width="1.2"/>
+    <path d="M139 84 C128 70, 123 53, 129 46 C135 41, 146 53, 152 68 Z" fill="url(#earPink)"/>
+    <path d="M212 92 C228 72, 236 48, 226 38 C216 30, 198 46, 190 66 Z" fill="url(#furCream)" stroke="#d9aa73" stroke-width="1.2"/>
+    <path d="M211 84 C222 70, 227 53, 221 46 C215 41, 204 53, 198 68 Z" fill="url(#earPink)"/>
+
+    <!-- Puppy Head (Cream base) -->
+    <ellipse cx="175" cy="96" rx="42" ry="36" fill="url(#furCream)"/>
+
+    <!-- White Forehead Blaze & Fluffy Cheeks/Muzzle -->
+    <path d="M175 61 C167 61, 164 76, 162 90 C148 92, 136 99, 137 110 C138 124, 155 133, 175 133 C195 133, 212 124, 213 110 C214 99, 202 92, 188 90 C186 76, 183 61, 175 61 Z" fill="url(#furWhite)"/>
+
+    <!-- Fluffy White Chest Ruff -->
+    <path d="M153 128 L163 144 L175 135 L187 144 L197 128 C190 133, 160 133, 153 128 Z" fill="url(#furWhite)"/>
+
+    <!-- Expressive Dark Puppy Eyes -->
+    <circle cx="157" cy="96" r="6.8" fill="#181523"/>
+    <circle cx="193" cy="96" r="6.8" fill="#181523"/>
+    <circle cx="159.2" cy="93.8" r="2.3" fill="#ffffff"/>
+    <circle cx="195.2" cy="93.8" r="2.3" fill="#ffffff"/>
+    <circle cx="155" cy="98.2" r="1.2" fill="#38bdf8"/>
+    <circle cx="191" cy="98.2" r="1.2" fill="#38bdf8"/>
+
+    <!-- Cute Glossy Puppy Nose & Happy Smile -->
+    <ellipse cx="175" cy="108" rx="7" ry="5" fill="#18181b"/>
+    <ellipse cx="173.5" cy="106.5" rx="2.2" ry="1.1" fill="#ffffff" opacity="0.45"/>
+    <path d="M167 116 Q175 123 183 116" fill="none" stroke="#18181b" stroke-width="2.6" stroke-linecap="round"/>
+
+    <!-- Little White Puppy Paws on Laptop -->
+    <ellipse cx="131" cy="153" rx="10.5" ry="7.5" fill="url(#furWhite)"/>
+    <ellipse cx="219" cy="153" rx="10.5" ry="7.5" fill="url(#furWhite)"/>
+
+    <!-- Laptop Lid & Glowing Screen -->
+    <rect x="112" y="144" width="126" height="72" rx="10" fill="url(#laptopGrad)" stroke="url(#brandGrad)" stroke-width="2.2"/>
+    <rect x="120" y="152" width="110" height="56" rx="6" fill="url(#screenGlow)"/>
+
+    <!-- Animated Code Lines on Screen -->
+    <rect class="code-line-1" x="130" y="164" width="46" height="5" rx="2.5" fill="#c4b5fd"/>
+    <rect class="code-line-2" x="130" y="176" width="76" height="5" rx="2.5" fill="#38bdf8"/>
+    <rect class="code-line-3" x="130" y="188" width="58" height="5" rx="2.5" fill="#60a5fa"/>
+    <circle cx="214" cy="195" r="4" fill="#34d399"/>
+
+    <!-- Laptop Base -->
+    <path d="M98 218 L252 218 L242 228 L108 228 Z" fill="#334155" stroke="#64748b" stroke-width="1.2"/>
+    <rect x="158" y="220" width="34" height="3" rx="1.5" fill="#94a3b8"/>
+  </g>
+
+  <!-- Right Column: Wordmark, Tagline, Live Terminal Bar & Host Pills -->
+  <g transform="translate(330, 58)">
+    <!-- Wordmark -->
+    <text x="0" y="42" font-size="54" fill="url(#brandGrad)" class="title">GasperAI</text>
+    <rect x="242" y="12" width="96" height="24" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <text x="290" y="28" text-anchor="middle" font-size="11.5" fill="#7dd3fc" class="mono">v1.0.0 · Go</text>
+
+    <!-- Tagline -->
+    <text x="2" y="76" font-size="16.5" fill="#cbd5e1" class="subtitle">
+      Single-Binary AI Coding Harness · Verification Orchestrator · Memorín Memory
+    </text>
+
+    <!-- Animated Terminal Preview Bar -->
+    <rect x="0" y="96" width="580" height="44" rx="10" fill="#060a14" stroke="#26324d" stroke-width="1.5"/>
+    <circle cx="18" cy="118" r="4.5" fill="#f87171"/>
+    <circle cx="34" cy="118" r="4.5" fill="#fbbf24"/>
+    <circle cx="50" cy="118" r="4.5" fill="#34d399"/>
+    <text x="72" y="123" font-size="14" fill="#94a3b8" class="mono">$</text>
+    <text x="88" y="123" font-size="14" fill="#e2e8f0" class="mono">gasperai</text>
+    <text x="166" y="123" font-size="13.5" fill="#64748b" class="mono"># Install · Configure · Sync · Upgrade · Doctor</text>
+    <rect class="cursor-blink" x="556" y="109" width="8" height="18" rx="1.5" fill="#38bdf8"/>
+
+    <!-- Host & Capability Pills -->
+    <g transform="translate(0, 158)" class="mono" font-size="12">
+      <rect x="0" y="0" width="160" height="28" rx="14" fill="#172036" stroke="#818cf8" stroke-opacity="0.55"/>
+      <circle cx="15" cy="14" r="4" fill="#34d399"/>
+      <text x="27" y="18" fill="#e2e8f0">Antigravity ≥1.5.14</text>
+
+      <rect x="172" y="0" width="136" height="28" rx="14" fill="#172036" stroke="#38bdf8" stroke-opacity="0.55"/>
+      <circle cx="187" cy="14" r="4" fill="#34d399"/>
+      <text x="199" y="18" fill="#e2e8f0">Codex ≥0.170.0</text>
+
+      <rect x="320" y="0" width="128" height="28" rx="14" fill="#172036" stroke="#c084fc" stroke-opacity="0.55"/>
+      <circle cx="335" cy="14" r="4" fill="#34d399"/>
+      <text x="347" y="18" fill="#e2e8f0">Claude ≥1.0.0</text>
+
+      <rect x="460" y="0" width="120" height="28" rx="14" fill="#172036" stroke="#a78bfa" stroke-opacity="0.55"/>
+      <text x="520" y="18" text-anchor="middle" fill="#c4b5fd">SQLite FTS5</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,53 @@
+{
+  "default_profile": "antigravity-no-argon",
+  "profiles": {
+    "antigravity": {
+      "host": "antigravity",
+      "roles": {
+        "orchestrator": { "model": "gemini-4-argon-high" },
+        "researcher": { "model": "gemini-3.8-flash-high" },
+        "worker": { "model": "gemini-4-hydrogen-high" },
+        "reviewer": { "model": "gemini-4-neon-medium" },
+        "judge_a": { "model": "gemini-4-argon-high" },
+        "judge_b": { "model": "gemini-4-neon-high" }
+      }
+    },
+    "antigravity-no-argon": {
+      "host": "antigravity",
+      "roles": {
+        "orchestrator": { "model": "gemini-4-neon-high" },
+        "researcher": { "model": "gemini-3.8-flash-high" },
+        "worker": { "model": "gemini-4-hydrogen-high" },
+        "reviewer": { "model": "gemini-4-neon-medium" },
+        "judge_a": { "model": "gemini-4-neon-high" },
+        "judge_b": { "model": "gemini-4-hydrogen-high" }
+      }
+    },
+    "antigravity-hydrogen": {
+      "host": "antigravity",
+      "roles": {
+        "orchestrator": { "model": "gemini-4-hydrogen-high" },
+        "researcher": { "model": "gemini-3.8-flash-high" },
+        "worker": { "model": "gemini-4-hydrogen-high" },
+        "reviewer": { "model": "gemini-4-hydrogen-medium" },
+        "judge_a": { "model": "gemini-4-hydrogen-high" },
+        "judge_b": { "model": "gemini-3.8-flash-high" }
+      }
+    },
+    "codex": {
+      "host": "codex",
+      "roles": {
+        "orchestrator": { "model": "gpt-6.2-sol", "effort": "medium" },
+        "worker": { "model": "gpt-6.2-sol", "effort": "medium" }
+      }
+    },
+    "balanced": {
+      "host": "codex",
+      "roles": {
+        "orchestrator": { "model": "gpt-6.2-astra", "effort": "high" },
+        "worker": { "model": "gpt-6.2-sol" },
+        "researcher": { "model": "gpt-6.1-terra" }
+      }
+    }
+  }
+}
